@@ -1,0 +1,9 @@
+# Downloaded benchmark task data (fetched via sample_evals/fetch_data.sh)
+sample_evals/*/environment/task_data/*
+!sample_evals/*/environment/task_data/.gitkeep
+
+# Python / test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
